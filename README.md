@@ -135,13 +135,3 @@ The script will capture video from your webcam and display the output. If drowsi
 
 ---
 
-## Author
-
-Parth
-
----
-
-## License
-
-[MIT License](https://opensource.org/licenses/MIT) or any other license you prefer.
-
